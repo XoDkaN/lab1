@@ -45,34 +45,12 @@
 g++ -std=c++17 -Wall -Wextra -Werror -pedantic -finput-charset=UTF-8 -fexec-charset=UTF-8 main.cpp -o netpbm_gen.exe
 ```
 
-### MSVC (Developer Command Prompt)
-
-```bat
-cl /std:c++17 /utf-8 /EHsc main.cpp
-```
-
-### Linux / macOS
-
-```bash
-g++ -std=c++17 -Wall -Wextra -Werror -pedantic main.cpp -o netpbm_gen
-./netpbm_gen
-```
-
 ## Запуск
 
 ```bash
-./netpbm_gen        # Linux / macOS
-netpbm_gen.exe      # Windows
+./main        # Linux / macOS
+./main.exe      # Windows
 ```
-
-Если в старом `cmd.exe` кириллица отображается некорректно, выполните:
-
-```bat
-chcp 65001
-netpbm_gen.exe
-```
-
-или запустите программу в **Windows Terminal**.
 
 ## Меню программы
 
@@ -99,12 +77,6 @@ netpbm_gen.exe
 - `polygon_fill.ppm` / `polygon_fill.pgm` — многоугольник и заливка;
 - `truchet_chess.ppm` / `truchet_chess.pgm` — шахматная доска с плитами Трюше.
 
-Конвертация в PNG для отчёта (ImageMagick / ffmpeg / GIMP):
-
-```bash
-magick shapes.ppm shapes.png
-magick truchet_chess.ppm truchet_chess.png
-```
 
 ## Обработка ошибок
 
